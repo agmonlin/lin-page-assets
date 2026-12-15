@@ -62,9 +62,10 @@
 
 /* --- 5. חמשת הצעדים והפרקים: מרכז אחד --- */
 .ln .reg-steps{max-width:560px!important;text-align:center!important;margin-bottom:0!important}
-.ln .reg-steps .reg-step{border:0!important;padding:0 0 58px!important;position:relative;text-align:center!important;margin:0 auto!important}
-.ln .reg-steps .reg-step:not(:last-child)::after{content:"";position:absolute;bottom:14px;left:50%;width:2px;height:40px;margin-left:-1px;border-radius:2px;background:linear-gradient(rgba(245,194,107,0),#F5C26B,rgba(245,194,107,0)) 0 0/100% 60% no-repeat rgba(245,194,107,.22);animation:mxDrip 2s linear infinite}
-@keyframes mxDrip{0%{background-position:0 -24px}70%,100%{background-position:0 40px}}
+.ln .reg-steps .reg-step{border:0!important;padding:0 0 74px!important;position:relative;text-align:center!important;margin:0 auto!important}
+.ln .reg-steps .reg-step:not(:last-child)::after{content:"";position:absolute;bottom:16px;left:50%;width:1px;height:44px;background:linear-gradient(rgba(245,194,107,0),rgba(245,194,107,.75))}
+.ln .stn{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 20px;border-radius:50%;border:1px solid rgba(245,194,107,.6);background:radial-gradient(circle at 50% 30%,rgba(245,194,107,.2),rgba(245,194,107,.04));color:var(--g);font-size:24px;font-weight:700;line-height:1;box-shadow:0 0 0 6px rgba(245,194,107,.05),0 0 34px rgba(245,194,107,.14)}
+.ln .stn i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .ln .reg-steps .reg-step:last-child{padding-bottom:10px!important}
 .ln .reg-step h3.hk{margin:6px auto 14px!important}
 .ln .reg-step h3.hk b{color:var(--g)}
@@ -90,40 +91,20 @@
 @media(prefers-reduced-motion:no-preference){.ln .h6-ring .h6-chip.c4{animation:lnChipB 4.9s ease-in-out -3.1s infinite}}
 
 /* --- 6. איורים מונפשים (ill.js) --- */
-.ill{width:min(600px,100%);margin:8px auto 34px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.ill svg{display:block;width:100%;height:auto}
-.ill-office,.ill-yes{aspect-ratio:640/392}.ill-lead,.ill-shower,.ill-s4{aspect-ratio:640/430}.ill-crash{aspect-ratio:640/372}.ill-home{aspect-ratio:640/400}.ill-s1{aspect-ratio:600/400}.ill-s2{aspect-ratio:600/410}.ill-s3{aspect-ratio:640/456}.ill-s5{aspect-ratio:640/410}
-.ln .reg-step .ill{width:min(520px,100%);margin:0 auto 22px}
-.ln .ill-office{margin-bottom:6px}
-/* שורת המצב של עידו */
-.wst:not(.on) *{animation-play-state:paused!important}
-.wst{display:flex;align-items:center;gap:14px;width:min(350px,100%);margin:4px auto 34px;padding:13px 16px;border-radius:20px;background:#1f2c34;box-shadow:0 0 0 1px rgba(245,194,107,.22),0 24px 50px -20px rgba(0,0,0,.8);text-align:right;direction:rtl}
-.wst-av{flex:none;width:56px;height:56px;border-radius:50%;background:center/cover;animation:wsA 5.6s infinite}
-.wst b{display:block;color:#fff;font:700 18px/1.3 Heebo,sans-serif}
-.wst-l{display:block;position:relative;height:22px;min-width:232px}
-.wst small{position:absolute;inset:0;font:400 15px/22px Heebo,sans-serif;color:#9fb0ba;white-space:nowrap}
-.wst .a{animation:wsa 5.6s infinite}.wst .b{color:#F5C26B;font-weight:700;animation:wsb 5.6s infinite}
-@keyframes wsa{0%,40%{opacity:1;transform:none}45%,95%{opacity:0;transform:translateY(-9px)}100%{opacity:1;transform:none}}
-@keyframes wsb{0%,42%{opacity:0;transform:translateY(9px)}48%,92%{opacity:1;transform:none}97%,100%{opacity:0;transform:translateY(-9px)}}
-@keyframes wsA{0%,43%{box-shadow:0 0 0 0 rgba(245,194,107,0)}48%{box-shadow:0 0 0 4px rgba(245,194,107,.95)}92%{box-shadow:0 0 0 3px rgba(245,194,107,.5)}100%{box-shadow:0 0 0 0 rgba(245,194,107,0)}}
-
-@media(max-width:360px){.wst{gap:11px;padding:12px}.wst-av{width:48px;height:48px}.wst-l{min-width:0}.wst small{font-size:13.5px}}
-
-/* "עזוב, לא משנה" */
-.ln .nvm{margin:8px auto 40px!important;max-width:370px!important;width:100%!important}
-.KIN .nvm-av{display:grid;place-items:center;background:#6b7c85!important;color:#fff;font-weight:700;font-size:19px}
-.KIN .KINb-js .nvm-re{opacity:0}
-.KIN .KINb-sent .nvm-re{animation:KINbUp .5s .95s both}
+.ill{width:min(330px,70%);margin:4px auto 34px}
+.ill svg{display:block;width:100%;height:auto;overflow:visible}
+.ill-lead,.ill-s4{aspect-ratio:640/430}.ill-s3{aspect-ratio:640/456}
+.ln .reg-step .ill{width:min(300px,66%);margin:6px auto 24px}
 .ln #lnLoop{margin:30px auto 48px!important;text-align:center}
 
 /* הייתי מתרסקת: המשפט תמיד נראה, רק נוחת ומרעיד */
-.ln .crash{margin-bottom:0!important}
+.ln .crash{margin-bottom:26px!important}
 .ln .crash .lnx-beat{animation:crF 3.8s infinite!important;transform-origin:50% 100%}
 @keyframes crF{0%,4%{transform:translateY(-14px) rotate(-2deg);animation-timing-function:cubic-bezier(.6,0,1,.6)}12%{transform:none;animation-timing-function:ease-out}14%{transform:scale(1.05,.86)}19%{transform:translateY(-4px)}24%,84%{transform:none;animation-timing-function:ease-in-out}100%{transform:translateY(-14px) rotate(-2deg)}}
 
-@media(prefers-reduced-motion:reduce){.wst *,.ln .nag p,.ln .crash .lnx-beat,.ln .ulx path,.ln .sh i,.ln .reg-step::after{animation:none!important}.ln .ulx path{stroke-dashoffset:0}.wst .a{opacity:0}}
-html.a11y-stop .wst *,html.a11y-stop .ln .nag p,html.a11y-stop .ln .crash .lnx-beat,html.a11y-stop .ln .ulx path,html.a11y-stop .ln .sh i,html.a11y-stop .ln .reg-step::after{animation:none!important}
-html.a11y-stop .ln .ulx path{stroke-dashoffset:0}html.a11y-stop .wst .a{opacity:0}
+@media(prefers-reduced-motion:reduce){.ln .nag p,.ln .crash .lnx-beat,.ln .ulx path,.ln .sh i{animation:none!important}.ln .ulx path{stroke-dashoffset:0}}
+html.a11y-stop .ln .nag p,html.a11y-stop .ln .crash .lnx-beat,html.a11y-stop .ln .ulx path,html.a11y-stop .ln .sh i{animation:none!important}
+html.a11y-stop .ln .ulx path{stroke-dashoffset:0}html.a11y-stop 
 
 /* תיקונים אחרי צילום */
 .ln section .hk,.ln section .hk span,.ln section p.v{text-wrap:balance!important}
@@ -163,3 +144,52 @@ html.a11y-stop .cwm i{animation:none!important;transform:none}
 .ln a.btn>span:first-child,.ln #h6Faq summary,.ln #h6Faq summary *{text-wrap:balance}
 @media(max-width:430px){.ln #lnPrice a.btn{font-size:17px!important;padding-inline:14px!important;gap:8px!important}}
 @media(max-width:350px){html .ln #lnPrice .price .amt.amt{font-size:62px!important}html .ln #lnPrice a.btn.btn{font-size:15.5px!important}html .ln #lnPrice a.btn.btn>i{width:36px!important;height:36px!important;flex:0 0 36px!important}}
+
+/* --- 7. פירוק גושי טקסט בטכניקות של הדף החי --- */
+.ln .lt{max-width:430px;margin:26px auto 40px;text-align:center}
+.ln .lt p{margin:0 0 16px!important;font-size:calc(var(--t-v) + 3px);font-weight:700;line-height:1.45;color:#fff;text-wrap:balance;transition:opacity .55s ease,color .55s ease}
+.ln .lt.js p{opacity:.26}.ln .lt.js p.in{opacity:1}.ln .lt.js p.now{color:var(--g)}
+.ln .rl{position:relative;max-width:360px;margin:6px auto 40px;padding:6px 34px 6px 0;text-align:right}
+.ln .rl p{position:relative;margin:0 0 22px!important;font-size:var(--t-v);line-height:1.6;color:#F3E9DF;text-wrap:balance;transition:opacity .55s ease}
+.ln .rl p:last-child{margin-bottom:0!important}
+.ln .rl-r{position:absolute;top:18px;bottom:40px;right:6px;width:1px;background:rgba(245,194,107,.22)}
+.ln .rl-r b{position:absolute;top:0;right:0;width:1px;height:calc(var(--p,1)*100%);background:var(--g);box-shadow:0 0 12px rgba(245,194,107,.8)}
+.ln .rl p::before{content:"";position:absolute;top:.55em;right:-33px;width:11px;height:11px;border-radius:50%;background:var(--g);box-shadow:0 0 0 5px rgba(245,194,107,.14),0 0 18px rgba(245,194,107,.55);transition:opacity .4s}
+.ln .rl.js p{opacity:.35}.ln .rl.js p.in{opacity:1}
+/* הפייסבוק: תמונה אחת שחוזרת אחורה בשנים */
+.yrs{position:relative;width:min(290px,74%);margin:10px auto 44px}
+.yrs-f{position:relative;aspect-ratio:3/2;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(245,194,107,.4),0 30px 60px -26px rgba(0,0,0,.9)}
+.yrs-f i{position:absolute;inset:0;background:center/cover;opacity:0;animation:yrI 9s infinite}
+.yrs-f::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(11,8,6,.82))}
+.yrs-n{position:absolute;bottom:22px;right:20px;height:44px;width:120px;direction:ltr}
+.yrs-n b{position:absolute;right:0;bottom:0;font:800 40px/1 Heebo,sans-serif;color:var(--g);letter-spacing:-1px;opacity:0;animation:yrN 9s infinite}
+.yrs :nth-child(2){animation-delay:3s}.yrs :nth-child(3){animation-delay:6s}
+.yrs-n,.yrs-r{animation:none}
+.yrs-r{position:absolute;bottom:12px;left:20px;right:20px;height:1px;background:rgba(245,194,107,.25)}
+.yrs-r i{position:absolute;inset:0;background:var(--g);transform-origin:100% 50%;animation:yrR 9s linear infinite}
+@keyframes yrI{0%{opacity:0;transform:scale(1.07)}7%,33%{opacity:1}41%{opacity:0;transform:scale(1)}100%{opacity:0}}
+@keyframes yrN{0%{opacity:0;translate:0 10px}6%,31%{opacity:1;translate:0 0}36%,100%{opacity:0;translate:0 -8px}}
+@keyframes yrR{0%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
+.yrs:not(.on) *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.yrs *{animation:none!important}.yrs-f i:last-child,.yrs-n b:last-child{opacity:1}}
+html.a11y-stop .yrs *{animation:none!important}html.a11y-stop .yrs-f i:last-child,html.a11y-stop .yrs-n b:last-child{opacity:1}
+/* ההקלדה לעידו: רק שדה הקלדה, כמו בדף החי, בלי טלפון ובלי מקלדת */
+.ln .KIN-draft{background:none!important;border:0!important;box-shadow:none!important;min-height:0!important;height:auto!important;overflow:visible!important;max-width:380px!important;margin:6px auto 74px!important;padding:0!important}
+.ln .KIN-draft .kin12-bar,.ln .KIN-draft .kin12-chat,.ln .KIN-draft .kin12-kb{display:none!important}
+.ln .KIN-draft .kin12-row{display:flex;align-items:center;gap:10px;background:none!important;padding:0!important;margin:0!important;border:0!important}
+.ln .KIN-draft .kin12-field{flex:1;min-height:78px;display:flex;align-items:center;padding:12px 22px!important;border-radius:28px!important;background:#1A1512!important;border:1.5px solid rgba(245,194,107,.4)!important;color:#F3E9DF!important;font-size:18px!important;font-weight:600;line-height:1.4!important}
+.ln .KIN-draft .kin12-send{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%!important;background:rgba(245,194,107,.1)!important;border:1.5px solid #F5C26B!important;color:#F5C26B!important}
+/* השעונים קטנים ושקטים יותר */
+.ln .KIN-watch .kin12-dial,.ln .KIN-watch .kin12-dig{zoom:.74}
+.ln .t13-solo .t13-dial{zoom:.66}
+/* הטלפון היחיד באזור הזה: נמוך וצר יותר */
+.ln .KIN-friend{min-height:0!important;height:470px!important;max-width:330px!important;margin-inline:auto!important}
+.ln .KIN-advice{max-width:330px!important;margin-inline:auto!important}
+.ln .KIN-draft .kin12-ns{position:absolute!important;inset:auto 0 auto 0!important;top:calc(100% + 16px)!important;height:auto!important;margin:0!important;padding:0!important;background:none!important;text-align:center;font-size:19px!important;line-height:1.3!important}
+/* קיר ההודעות: פתיחה הדרגתית */
+.cw-wall.cut{max-height:1080px;overflow:hidden;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}
+@media(min-width:768px){.cw-wall.cut{max-height:820px}}
+.cw-more{display:none;place-items:center;width:56px;height:56px;margin:6px auto 26px;padding:0;border-radius:50%;border:1px solid rgba(245,194,107,.65);background:rgba(245,194,107,.08);box-shadow:0 0 0 6px rgba(245,194,107,.05),0 0 30px rgba(245,194,107,.16);cursor:pointer}
+.cw-wall.cut+.cw-more{display:grid}
+.cw-more svg{width:22px;height:22px;fill:none;stroke:#F5C26B;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cw-more:focus-visible{outline:2px solid #FFE9BC;outline-offset:4px}
