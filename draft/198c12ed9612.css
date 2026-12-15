@@ -1,0 +1,239 @@
+/* ===== v13 · Timeline A design layer ===== */
+.t13-story{--g:#F5C26B;--g2:#FFE3A3;--co:#E86A4A;--tx:#F3E9DF;--mu:#B9AEA3;position:relative;max-width:520px;margin:0 auto;padding:6px 0 30px;text-align:right;direction:rtl}
+.t13-story>*{position:relative}
+.t13-rail{position:absolute!important;right:8px;top:0;bottom:0;width:2px;background:rgba(245,194,107,.13);pointer-events:none}
+.t13-rail i{position:absolute;top:0;right:0;width:2px;height:0;background:linear-gradient(#FFE3A3,#F5C26B);box-shadow:0 0 12px #F5C26B,0 0 28px rgba(245,194,107,.45)}
+.t13-rail b{position:absolute;right:-6px;top:0;width:14px;height:14px;border-radius:50%;background:#FFE3A3;box-shadow:0 0 0 4px rgba(245,194,107,.22),0 0 22px #F5C26B;transform:translateY(-7px)}
+.t13-line>:not(.t13-rail):not(.t13-wide){padding-right:30px}
+.t13-story:not(.t13-line) .t13-stamp::before{display:none}
+
+/* reveal (text is never hidden for good: JS adds .t13-in, a 2.5s failsafe and reduced-motion show everything) */
+.t13-js .t13-beat{opacity:0;transform:translateY(24px);transition:opacity .5s ease,transform .65s cubic-bezier(.2,.8,.2,1)}
+.t13-js .t13-beat.t13-in{opacity:1;transform:none}
+
+/* time / place stamp */
+.t13-stamp{display:flex;align-items:center;gap:9px;margin:30px 0 14px}
+.t13-stamp::before{content:"";position:absolute;right:-1px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;border:2px solid #F5C26B;background:#0B0806;box-shadow:0 0 14px rgba(245,194,107,.6)}
+.t13-story .t13-stamp .t{font:900 26px/1 Heebo,sans-serif;color:#F5C26B;font-variant-numeric:tabular-nums}
+.t13-story .t13-stamp .l{font:700 13px/1 Heebo,sans-serif;color:#B9AEA3;letter-spacing:0;border:1px solid rgba(245,194,107,.3);border-radius:99px;padding:5px 11px}
+.t13-js .t13-stamp.t13-beat{transform:translateX(30px)}
+.t13-js .t13-stamp.t13-beat.t13-in{transform:none}
+
+/* narration */
+.t13-story .t13-n{font:400 18px/1.75 Heebo,sans-serif;color:#F3E9DF;margin:0 0 22px;text-align:right}
+.t13-story .t13-n strong{color:#fff;font-weight:700}
+.t13-story .t13-n em{font-style:normal;color:#F5C26B;font-weight:700}
+
+/* speech bubbles */
+.t13-story .t13-who{font:700 12px/1 Heebo,sans-serif;color:#B9AEA3;letter-spacing:0;margin:0 0 7px}
+.t13-bubs{margin:0 0 22px}
+.t13-story .t13-bub{display:inline-block;max-width:88%;padding:13px 17px;border-radius:20px;font:500 19px/1.5 Heebo,sans-serif;text-align:right}
+.t13-bub+.t13-bub{margin-top:7px}
+.t13-bub.them{background:#2a2420;border:1px solid rgba(255,255,255,.08);border-top-right-radius:6px;color:#fff}
+.t13-me{text-align:left}
+.t13-me .t13-who{text-align:left}
+.t13-bub.me{background:linear-gradient(135deg,#F5C26B,#e0a24a);color:#1A1208;font-weight:700;border-top-left-radius:6px;box-shadow:0 10px 30px rgba(245,194,107,.22)}
+.t13-js .t13-bub{transform:scale(.65);opacity:0;transform-origin:top right;transition:transform .5s cubic-bezier(.3,1.6,.5,1),opacity .3s}
+.t13-js .t13-me .t13-bub{transform-origin:top left}
+.t13-js .t13-in .t13-bub{transform:none;opacity:1}
+.t13-js .t13-in .t13-bub+.t13-bub{transition-delay:.25s}
+.t13-js .t13-in .t13-bub+.t13-bub+.t13-bub{transition-delay:.5s}
+
+/* inner voice */
+.t13-head{border-right:3px dashed #E86A4A;padding:10px 16px 10px 6px!important;margin:0 0 24px 0;background:linear-gradient(270deg,rgba(232,106,74,.13),transparent)}
+.t13-line>.t13-head{margin-right:30px}
+.t13-story>.t13-head{padding-right:16px!important}
+.t13-story .t13-head .lab{font:800 12px/1 Heebo,sans-serif;color:#E86A4A;letter-spacing:0;margin:0 0 8px}
+.t13-story .t13-head p{font:300 20px/1.6 Heebo,sans-serif;font-style:italic;color:#FFE3A3;margin:0}
+.t13-head p+p{margin-top:6px}
+.t13-head strong,.t13-head em{font-weight:800;color:#fff;font-style:italic}
+
+/* punchline */
+.t13-story .t13-punch{font:900 32px/1.18 Heebo,sans-serif;color:#fff;margin:8px 0 18px;text-align:right;text-wrap:balance}
+.t13-story .t13-punch em{font-style:normal;color:#F5C26B;text-shadow:0 0 30px rgba(245,194,107,.45)}
+.t13-punch .t13-w{display:inline-block}
+.t13-js .t13-punch .t13-w{opacity:0;transform:translateY(36px) rotate(4deg);filter:blur(6px);transition:.5s cubic-bezier(.2,.9,.2,1)}
+.t13-js .t13-in .t13-punch .t13-w,.t13-js .t13-punch.t13-in .t13-w{opacity:1;transform:none;filter:none}
+.t13-story .t13-aside{font:400 16px/1.6 Heebo,sans-serif;color:#B9AEA3;font-style:italic;margin:-8px 0 24px;text-align:right}
+.t13-story .t13-kick{font:800 20px/1.5 Heebo,sans-serif;color:#F5C26B;margin:0 0 22px;text-align:right}
+
+/* question to the reader: gold left rule */
+.t13-story .t13-ask{font:500 19px/1.65 Heebo,sans-serif;color:#fff;margin:0 0 18px;text-align:right}
+.t13-ask::after{content:"";display:block;width:46px;height:2px;margin-top:10px;background:linear-gradient(270deg,#F5C26B,transparent)}
+
+/* wide blocks (scenes, buttons) sit over the full width */
+.t13-wide{padding-right:0!important;margin:10px 0 26px}
+
+/* ===== free scenes: no boxes ===== */
+.t13-free .KIN,.t13-free .KINb-s{background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important}
+.t13-free .KINb-s:after{display:none!important}
+.t13-free .m12-art{-webkit-mask:radial-gradient(75% 70% at 50% 50%,#000 55%,transparent 100%);mask:radial-gradient(75% 70% at 50% 50%,#000 55%,transparent 100%)}
+.t13-free .kin12-card{background:rgba(255,255,255,.035)!important}
+/* phones keep a phone body, lose the brown card */
+.t13-phone .KIN{background:#0b141a!important;border-radius:34px!important;border:0!important;box-shadow:0 0 0 9px #1d1915,0 0 0 10px rgba(245,194,107,.28),0 30px 60px rgba(0,0,0,.6),0 0 60px rgba(245,194,107,.08)!important;max-width:330px!important;margin:24px auto!important}
+.t13-phone .KINb-s{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+.t13-phone .KINb-s:after{display:none!important}
+.t13-phone .KINb-phone{border-radius:30px!important;border:0!important;box-shadow:0 0 0 9px #1d1915,0 0 0 10px rgba(245,194,107,.28),0 30px 60px rgba(0,0,0,.6)!important;max-width:320px;margin:0 auto}
+.t13-phone .KIN-fb{background:#fff!important}
+
+/* ===== free clock (office) ===== */
+.t13-clock{position:relative;text-align:center;padding:8px 0 4px}
+.t13-clock .cap{font:400 15px/1.4 Heebo,sans-serif;color:#B9AEA3;margin:0}
+.t13-dial{position:relative;width:220px;height:220px;margin:16px auto 84px}
+.t13-dial svg{position:absolute;inset:0;overflow:visible;width:100%;height:100%}
+.t13-dial .tk{stroke:rgba(245,194,107,.5);stroke-linecap:round}
+.t13-dial .ring{fill:none;stroke:rgba(245,194,107,.1);stroke-width:3}
+.t13-dial .arc{fill:none;stroke:url(#t13gc);stroke-width:5;stroke-linecap:round;filter:drop-shadow(0 0 8px rgba(245,194,107,.8))}
+.t13-dial .hand{stroke:#FFE3A3;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(245,194,107,.9))}
+.t13-dial .hub{fill:#FFE3A3}
+.t13-dial .dig{position:absolute;left:0;right:0;top:100%;margin-top:14px;font:900 52px/1 Heebo,sans-serif;color:#F5C26B;font-variant-numeric:tabular-nums;text-shadow:0 0 30px rgba(245,194,107,.5);transition:color .4s}
+.t13-dial .shock{position:absolute;inset:0;border-radius:50%;border:2px solid #E86A4A;opacity:0}
+.t13-clock.done .shock{animation:t13shock 1s ease-out}
+@keyframes t13shock{0%{opacity:.9;transform:scale(.9)}100%{opacity:0;transform:scale(1.6)}}
+.t13-clock.done .dig{color:#E86A4A;text-shadow:0 0 30px rgba(232,106,74,.7)}
+.t13-tl{position:relative;height:30px;margin:18px 34px 0}
+.t13-tl::before{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:rgba(245,194,107,.15)}
+.t13-tl i{position:absolute;top:8px;right:0;height:2px;width:0;background:linear-gradient(270deg,#F5C26B,#E86A4A);box-shadow:0 0 10px #F5C26B}
+.t13-tl span{position:absolute;top:0;transform:translateX(50%);font:800 13px/1 Heebo,sans-serif;color:#B9AEA3;padding-top:18px;transition:color .3s}
+.t13-tl span::before{content:"";position:absolute;top:3px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#0B0806;border:2px solid rgba(245,194,107,.4);transition:.3s}
+.t13-tl span.hit{color:#FFE3A3}
+.t13-tl span.hit::before{background:#F5C26B;border-color:#FFE3A3;box-shadow:0 0 12px #F5C26B}
+.t13-clock .t13-q{margin:24px 0 0;font:900 26px/1.2 Heebo,sans-serif;color:#fff}
+.t13-js .t13-clock .t13-q{opacity:0;transform:scale(1.4);filter:blur(6px);transition:.5s cubic-bezier(.2,.9,.2,1)}
+.t13-js .t13-clock.done .t13-q{opacity:1;transform:none;filter:none}
+
+/* ===== non-story sections: calmer reading ===== */
+.t13-read p.v{text-align:right!important;max-width:34em;margin-right:auto;margin-left:auto}
+
+@media (max-width:360px){.t13-punch{font-size:27px}.t13-bub{font-size:17px}.t13-n{font-size:17px}}
+@media (prefers-reduced-motion:reduce){.t13-js .t13-beat,.t13-js .t13-bub,.t13-js .t13-punch .t13-w,.t13-js .t13-clock .t13-q{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
+.t13-bub.them em{font-style:normal;color:#F5C26B}
+.t13-bub.me em{font-style:normal;text-decoration:underline;text-underline-offset:4px}
+
+/* fixes after review */
+.t13-phone .KIN:has(.KINb-phone){background:none!important;box-shadow:none!important;border-radius:0!important;max-width:340px!important}
+.t13-clock{overflow-x:clip}
+.t13-story h2,.t13-story h3{text-align:right}
+
+/* ===== desktop (computer screens): wider column, bigger type ===== */
+@media (min-width:900px){
+.t13-story{max-width:780px;padding-bottom:50px}
+.t13-story .t13-n{font-size:21px;line-height:1.8;margin-bottom:26px}
+.t13-story .t13-punch{font-size:50px;margin:16px 0 26px}
+.t13-story .t13-aside{font-size:18px}
+.t13-story .t13-kick{font-size:25px}
+.t13-story .t13-ask{font-size:22px}
+.t13-story .t13-head p{font-size:24px}
+.t13-story .t13-head .lab,.t13-story .t13-who{font-size:14px}
+.t13-story .t13-bub{font-size:21px;max-width:62%;padding:15px 22px}
+.t13-bubs{margin-bottom:28px}
+.t13-story .t13-stamp .t{font-size:34px}
+.t13-story .t13-stamp .l{font-size:15px}
+.t13-stamp{margin:44px 0 18px}
+.t13-clock .t13-q{font-size:34px}
+.t13-wide{margin-top:16px;margin-bottom:34px}
+}
+/* no replay buttons: scenes loop by themselves */
+.kr,.KINb-re,.m12-re{display:none!important}
+/* clock in the live page's language: gold only, centered */
+.t13-solo{max-width:420px;margin:10px auto 34px;text-align:center}
+.t13-solo .dig{color:#F5C26B!important;text-shadow:0 0 26px rgba(245,194,107,.55)!important}
+.t13-solo .shock{border-color:#F5C26B!important;box-shadow:0 0 30px rgba(245,194,107,.4)!important}
+.t13-solo .t13-tl i{background:linear-gradient(270deg,#FFE3A3,#F5C26B)!important}
+.t13-solo .t13-q{color:#fff}
+/* friend scene prelude: screenshot → chats list → Tamar */
+.t13-pre{position:absolute;inset:0;z-index:8;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .35s}
+.t13-pre.on{opacity:1;visibility:visible}.t13-pre.s5{opacity:0}
+.t13-pre .pv{position:absolute;inset:0;background:#0b141a;display:flex;flex-direction:column;color:#fff;font:400 15px/1.4 Heebo,sans-serif}
+.t13-pre .pv-body{flex:1;text-align:center;padding-top:14px}
+.t13-pre .pv-body i{background:#1f2c34;border-radius:8px;padding:3px 12px;font-size:12px;color:#8696a0;font-style:normal}
+.t13-pre .pv-in{margin:8px;background:#2a3942;border-radius:22px;padding:10px 15px;font-size:16px;min-height:64px}
+.t13-pre .pv-list{transform:translateX(-100%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.t13-pre.s3 .pv-list{transform:none}
+.t13-pre .pv-hd{background:#1f2c34;padding:15px 16px;font-weight:800;font-size:19px}
+.t13-pre .pv-row{display:flex;gap:11px;align-items:center;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.06);transition:background .2s}
+.t13-pre .pv-row>div{min-width:0}
+.t13-pre .pv-row b{display:block;font-size:16px}
+.t13-pre .pv-row small{display:block;color:#8696a0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t13-pre .pv-row em{font-style:normal;color:#25d366}
+.t13-pre.s4 .r1{background:#2a3942}
+.t13-pre .pv-tap{position:absolute;top:66px;right:34%;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.4);opacity:0;transform:scale(.3)}
+.t13-pre.s4 .pv-tap{animation:pvTap .55s ease-out}
+@keyframes pvTap{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(1.8)}}
+.t13-pre .pv-flash{position:absolute;inset:0;background:#fff;opacity:0}
+.t13-pre.s2 .pv-flash{animation:pvFlash .5s ease-out}
+@keyframes pvFlash{0%{opacity:.95}100%{opacity:0}}
+.t13-pre .pv-thumb{position:absolute;left:12px;bottom:84px;width:46%;background:#0b141a;border:3px solid #fff;border-radius:12px;overflow:hidden;opacity:0;transform:scale(2.15);transform-origin:left bottom;box-shadow:0 12px 30px rgba(0,0,0,.65);font:400 12px/1.4 Heebo,sans-serif;color:#fff;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .25s}
+.t13-pre.s2 .pv-thumb{opacity:1;transform:none}
+.t13-pre.s4 .pv-thumb{opacity:0;transform:translate(-20px,20px) scale(.6)}
+.t13-pre .pv-thumb .kin12-bar{padding:6px 8px;font-size:12px}
+.t13-pre .pv-thumb .kin12-av,.t13-pre .pv-row .kin12-av{width:24px;height:24px}
+.t13-pre .pv-row .kin12-av{width:44px;height:44px}
+.t13-pre .pv-tt{padding:10px 8px 14px}
+.KIN-friend{min-height:560px}
+
+/* ===== Lin, 2026-12-15 round 2 ===== */
+:root{--imMaya:url(file:///Users/lin/lin-page-assets/draft/a84f4b311042.jpg);--imNoa:url(file:///Users/lin/lin-page-assets/draft/0415b2efae52.jpg);}
+/* the clock and the "I already know" list live free on the page, no box */
+.KIN-watch,.KIN-likes{background:none!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important}
+.KIN-watch{padding:14px 0 6px!important;margin:20px auto 26px!important}
+.KIN-watch .kin12-dial{box-shadow:0 0 0 2px #ffda91,0 0 0 9px #8a672c,0 0 0 11px #ffe7b5,0 0 70px rgba(245,194,107,.22)!important}
+.KIN-likes{padding:6px 4px!important;margin:22px auto 30px!important}
+.KIN-likes.js [data-at]{transition:.32s cubic-bezier(.3,1.5,.5,1)!important;transform:translateX(34px) scale(.94);filter:none}
+.KIN-likes.js [data-at].on{transform:none}
+.KIN-likes .kin12-card{background:linear-gradient(270deg,rgba(245,194,107,.13),rgba(245,194,107,.03))!important;border-color:rgba(245,194,107,.28)!important}
+.KIN-likes .kin12-av{width:46px;height:46px;box-shadow:0 0 0 2px #170f09,0 0 0 4px #F5C26B}
+.KIN-likes .kin12-card+.kin12-card:before{right:36px}
+.KIN-likes .kin12-dot{background:#F5C26B!important;animation:nagDot 1.4s infinite!important}
+@keyframes nagDot{0%{box-shadow:0 0 0 0 rgba(245,194,107,.7)}100%{box-shadow:0 0 0 14px rgba(245,194,107,0)}}
+.KIN-likes .kin12-hrt{color:#F5C26B!important;text-shadow:0 0 18px rgba(245,194,107,.6)}
+.KIN-likes .on .kin12-hrt{animation:kinBeat .8s .15s infinite!important}
+/* getting annoyed with myself: three lines that grow, and jump one after the other, in a loop */
+.nag{max-width:460px;margin:8px auto 40px;text-align:center;direction:rtl}
+.ln .nag p{margin:0;line-height:1.2;transform-origin:50% 60%;font-family:Heebo,sans-serif}
+.ln .nag .n1{font-size:23px;font-weight:500;color:#EADFD3;margin-bottom:16px;animation:nag1 4.8s .2s infinite}
+.ln .nag .n2{font-size:33px;font-weight:800;color:#fff;margin-bottom:16px;animation:nag2 4.8s .2s infinite}
+.ln .nag .n3{font-size:41px;line-height:1.1;font-weight:900;color:#F5C26B;text-shadow:0 0 30px rgba(245,194,107,.35);animation:nag3 4.8s .2s infinite}
+.nag svg{display:block;width:270px;max-width:80%;height:26px;margin:8px auto 0;overflow:visible}
+.nag path{fill:none;stroke:#F5C26B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:nagLine 4.8s .2s infinite both}
+@keyframes nag1{0%,12%,100%{transform:rotate(-2deg)}3%{transform:rotate(-2deg) scale(1.13)}6%{transform:rotate(1.5deg) scale(1.06)}9%{transform:rotate(-3.5deg) scale(1.02)}}
+@keyframes nag2{0%,14%,27%,100%{transform:rotate(2deg)}17%{transform:rotate(2deg) scale(1.15)}20%{transform:rotate(-2deg) scale(1.08)}23%{transform:rotate(4deg) scale(1.03)}}
+@keyframes nag3{0%,28%,44%,100%{transform:rotate(-1.5deg)}31%{transform:rotate(-1.5deg) scale(1.14)}34%{transform:rotate(1.5deg) scale(1.1)}37%{transform:rotate(-3deg) scale(1.05)}40%{transform:rotate(0) scale(1.02)}}
+@keyframes nagLine{0%,36%{stroke-dashoffset:100;opacity:1}58%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@media (min-width:900px){.nag{max-width:640px}.ln .nag .n1{font-size:30px}.ln .nag .n2{font-size:44px}.ln .nag .n3{font-size:56px}}
+@media (prefers-reduced-motion:reduce){.nag *{animation:none!important}.nag path{stroke-dashoffset:0}}
+/* WhatsApp with Tamar. In Hebrew WhatsApp my messages sit on the left */
+.KIN-chat{background:#0b141a!important}
+.KIN-chat .kin12-chat{display:flex;flex-direction:column;gap:8px;padding:16px 12px 20px;min-height:262px}
+.KIN-chat .kin12-m{max-width:84%;padding:8px 13px;border-radius:14px;border-start-start-radius:3px;background:#202c33;align-self:flex-start;font-size:16px;line-height:1.4}
+.KIN-chat .kin12-l{background:#005c4b;align-self:flex-end;border-start-start-radius:14px;border-start-end-radius:3px}
+.KIN-friend .kin12-m{align-self:flex-start!important}
+.KIN-friend .kin12-l{align-self:flex-end!important}
+.KIN-chat.js [data-at],.KIN-friend.js [data-at]{transition:.28s cubic-bezier(.3,1.4,.5,1)!important;filter:none}
+.t13-pre{transition-duration:.2s}
+.t13-pre .pv-list{transition-duration:.3s}
+.t13-pre .pv-thumb{transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .2s}
+/* free clock: pops in place, never over the heading, then breathes */
+.KIN-watch.go .kin12-dial{animation:watchIn .55s cubic-bezier(.3,1.4,.5,1) both,watchGlow 3s .6s ease-in-out infinite!important}
+@keyframes watchIn{0%{opacity:.35;transform:scale(.9) rotate(-5deg)}100%{opacity:1;transform:none}}
+@keyframes watchGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(245,194,107,0))}50%{filter:drop-shadow(0 0 26px rgba(245,194,107,.45))}}
+.KIN-chat .kin12-m,.KIN-friend .kin12-m{text-wrap:balance}
+.KIN-friend{min-height:482px!important}.KIN-friend .kin12-chat{min-height:420px!important;padding-bottom:18px!important}
+/* "what he said / what I heard": fast, free on the page, no box */
+.KIN-said,.KIN-said .KINb-s{background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important}
+.KIN-said .KINb-s:after{display:none!important}
+.KIN-said .KINb-on .KINb-a{animation-duration:.35s}
+.KIN-said .KINb-on .KINb-heard b{animation-duration:.32s}
+/* constant height while messages come in */
+.KIN-friend .kin12-dots:not(.on){display:none}
+.KIN-friend{height:500px!important;min-height:0!important}.KIN-friend .kin12-chat{min-height:0!important}
+.KIN-said .KINb-heard{font-size:clamp(25px,8.3vw,48px)!important;flex-wrap:nowrap!important;gap:4px 8px}
+/* phone chats: no card around the phone */
+.KIN:has(.KINb-phone){background:none!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important}
+.KIN .KINb-s:has(.KINb-phone){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:visible!important}
+.KIN .KINb-s:has(.KINb-phone):after{display:none!important}
+
+/* s01 only: spacing for the original h3.hk lines inside the timeline, nicer line breaks */
+.ln section.t13-s01 .t13-story>h3.hk{margin:46px 0 26px;text-align:right}
+.ln section.t13-s01 .t13-story>h3.hk:first-child,.ln section.t13-s01 .t13-story>.t13-rail+h3.hk{margin-top:0}
+.ln section.t13-s01 .t13-story p,.ln section.t13-s01 .t13-bub{text-wrap:pretty}
