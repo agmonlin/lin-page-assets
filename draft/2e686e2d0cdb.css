@@ -173,7 +173,7 @@
 .KIN-friend{min-height:560px}
 
 /* ===== Lin, 2026-12-15 round 2 ===== */
-:root{--imMaya:url(file:///Users/lin/lin-page-assets/draft/a84f4b311042.jpg);--imNoa:url(file:///Users/lin/lin-page-assets/draft/0415b2efae52.jpg);}
+:root{--imMaya:url(https://cdn.jsdelivr.net/gh/agmonlin/lin-page-assets@b11fd02601ed040971e6d14baee4de28d832a0d8/draft/a84f4b311042.jpg);--imNoa:url(https://cdn.jsdelivr.net/gh/agmonlin/lin-page-assets@b11fd02601ed040971e6d14baee4de28d832a0d8/draft/0415b2efae52.jpg);}
 /* the clock and the "I already know" list live free on the page, no box */
 .KIN-watch,.KIN-likes{background:none!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important}
 .KIN-watch{padding:14px 0 6px!important;margin:20px auto 26px!important}
