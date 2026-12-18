@@ -1,0 +1,316 @@
+
+/* ===== design14: שכבת עיצוב מעל הטקסט של קודקס ===== */
+.ln{--g:#F5C26B;--t-v:18px;--t-hk:25px;--t-h2:30px;--t-beat:34px}
+@media(min-width:768px){.ln{--t-v:20px;--t-hk:34px;--t-h2:46px;--t-beat:50px}}
+
+/* --- 1. סולם אחיד: ארבעה גדלים, ציר אחד --- */
+.ln .sg{display:block;text-wrap:balance}
+.ln section:not(.h6-hero):not(.h6-in) p.v,.ln #clinic-notes .v{font-size:var(--t-v)!important;font-weight:500!important;line-height:1.72!important;color:#E9DFD3;text-align:center!important;text-wrap:balance;max-width:640px!important;margin:0 auto 22px!important}
+.ln section:not(.h6-hero) p.v strong{font-weight:800!important;color:#fff}
+.ln section h3.hk,.ln .t13-q{font-size:var(--t-hk)!important;font-weight:800!important;line-height:1.3!important;letter-spacing:-.4px!important;text-align:center!important;text-wrap:balance;max-width:680px;margin:44px auto 20px!important;color:#fff}
+.ln section h3.hk:first-child{margin-top:0!important}
+.ln section h3.hk span{background:none!important;padding:0!important;text-wrap:balance}
+.ln section h3.hk em,.ln section h2 em,.ln section h2 .h6-acc{font-style:normal!important;background:none!important;padding:0!important;color:var(--g)!important;-webkit-text-fill-color:var(--g)!important;text-shadow:0 0 22px rgba(245,194,107,.35)!important;transform:none!important}
+.ln section h2:not(.h6-h1),.ln header h2{font-size:var(--t-h2)!important;font-weight:900!important;line-height:1.24!important;letter-spacing:-.5px;text-align:center!important;text-wrap:balance;margin:0 auto 22px!important}
+.ln .lnx-body{margin:38px auto 30px!important;text-align:center}
+.ln .lnx-b2{font-size:var(--t-beat)!important;line-height:1.24!important;text-wrap:balance;text-align:center}
+.ln .wow-thr{margin:30px auto 34px!important}
+.ln .reg-proof figcaption{text-wrap:balance}
+.ln #manager{padding:0!important;background:none!important}
+.ln #manager .z12-dust{display:none}
+
+/* כאילו, מה נסגר איתי */
+.ln .nag{max-width:560px;margin:10px auto 44px}
+.ln .nag p{transform:none;rotate:none!important;text-wrap:balance;text-align:center!important}
+.ln .nag .n1,.ln .nag .n2{font-size:var(--t-hk)!important;font-weight:800!important;line-height:1.3!important;margin:0 0 14px!important;color:#fff!important;animation:mxNag 5s ease infinite both!important}
+.ln .nag .n2{animation-delay:.22s!important}
+.ln .nag p.v{margin:14px auto 18px!important}
+.ln .nag .n3{font-size:var(--t-beat)!important;line-height:1.2!important;margin:0!important;animation:mxNag3 5s ease .5s infinite both!important}
+@keyframes mxNag{0%,100%{transform:none}4%{transform:translateY(-7px) rotate(-.8deg)}8%{transform:translateY(3px) rotate(.6deg)}12%,99%{transform:none}}
+@keyframes mxNag3{0%,100%{transform:none}5%{transform:scale(1.06)}10%,99%{transform:none}}
+
+/* --- 2. קווים שקופצים מתחת למילים --- */
+.ln .ul{position:relative;display:inline-block;white-space:nowrap}
+.ln .ulx{position:absolute;left:-2%;bottom:-.34em;width:104%;height:.46em;overflow:visible;pointer-events:none}
+.ln .ulx path{fill:none;stroke:var(--g);stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;stroke-width:3}
+.ln [data-ul=on] .ulx path{animation:mxUl 5.2s cubic-bezier(.65,0,.35,1) infinite}
+.ln [data-ul=on] .ulx path+path{animation-delay:.22s}
+@keyframes mxUl{0%{stroke-dashoffset:1}13%,90%{stroke-dashoffset:0;opacity:1}97%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:1;opacity:0}}
+/* הקווים על הודעות המטופלים: מצטיירים שוב ושוב */
+.ln .sh i{transform-origin:100% 50%}
+.ln .shots.on .sh i{animation:mxMark 6.4s cubic-bezier(.65,0,.35,1) calc(var(--hd,0s)*1.6) infinite both!important;transition:none!important}
+@keyframes mxMark{0%{transform:scaleX(0);opacity:1}10%,88%{transform:scaleX(1);opacity:1}95%{transform:scaleX(1);opacity:0}100%{transform:scaleX(0);opacity:0}}
+.ln .shots.on .sh{animation:mxShot .6s cubic-bezier(.2,1.3,.4,1) both}
+@keyframes mxShot{0%{translate:0 18px;scale:.96}100%{translate:0 0;scale:1}}
+
+/* --- 3. בלי אדום --- */
+.ln .m2-in,.ln .m2-in.m2-go{border-color:rgba(245,194,107,.6)!important;box-shadow:0 0 22px rgba(245,194,107,.14),0 16px 34px -18px rgba(0,0,0,.6)!important}
+.ln .h6-cd-dot,.ln .KINb-dr::after{background:var(--g)!important;box-shadow:0 0 0 0 rgba(245,194,107,.5)}
+.ln .KINb-input,.ln .KINb-dr{border-color:#F5C26B;caret-color:#F5C26B}
+
+/* --- 4. בועות ושיחות על אותו ציר --- */
+.ln .m2-trig{max-width:360px!important;margin:14px auto 30px!important}
+.ln .m2-b p{text-wrap:balance}
+.ln .m2-mid .m2-t2,.ln .m2-mid{align-items:center!important;justify-content:center!important}
+.ln .m2-mid .m2-b{align-self:center!important;margin-inline:auto!important}
+.ln .h6-thinks{max-width:400px!important;margin:16px auto 36px!important}
+.ln .h6-thinks.one{align-items:center}.ln .h6-thinks.one .h6-tb{align-self:center}
+.ln .h6-tb{text-align:center;text-wrap:balance}
+.ln .bossb{max-width:330px!important;margin:14px auto 38px!important}
+.ln .bossb .m2-b{align-self:center!important;margin-inline:auto!important;border-radius:20px!important;position:relative;text-align:center}
+.ln .bossb .m2-b::after{content:"";position:absolute;top:-9px;right:44px;width:16px;height:16px;border:solid rgba(245,194,107,.6);border-width:1.5px 0 0 1.5px;transform:rotate(45deg);background:#121B17}
+
+/* --- 5. חמשת הצעדים והפרקים: מרכז אחד --- */
+.ln .reg-steps{max-width:560px!important;text-align:center!important;margin-bottom:0!important}
+.ln .reg-steps .reg-step{border:0!important;padding:0 0 74px!important;position:relative;text-align:center!important;margin:0 auto!important}
+.ln .reg-steps .reg-step:not(:last-child)::after{content:"";position:absolute;bottom:16px;left:50%;width:1px;height:44px;background:linear-gradient(rgba(245,194,107,0),rgba(245,194,107,.75))}
+.ln .stn{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 20px;border-radius:50%;border:1px solid rgba(245,194,107,.6);background:radial-gradient(circle at 50% 30%,rgba(245,194,107,.2),rgba(245,194,107,.04));color:var(--g);font-size:24px;font-weight:700;line-height:1;box-shadow:0 0 0 6px rgba(245,194,107,.05),0 0 34px rgba(245,194,107,.14)}
+.ln .stn i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ln .reg-steps .reg-step:last-child{padding-bottom:10px!important}
+.ln .reg-step h3.hk{margin:6px auto 14px!important}
+.ln .reg-step h3.hk b{color:var(--g)}
+.ln .reg-step .v{margin-bottom:14px!important}
+.ln .offer-now .btn,.ln .cta .btn,.ln a.btn.ln-buy1,.ln a.btn.h6-how{max-width:440px!important;margin-inline:auto!important}
+.ln a.btn>span:first-child{flex:1 1 auto;text-align:center!important}
+@media(max-width:900px){
+ .ln .h6-feat,.ln .h6-feat>div,.ln .h6-feat h3,.ln .h6-feat p,.ln .h6-bt,.ln .h6-bt h4,.ln .h6-bt p,.ln .d3-who,.ln .d3-who *{text-align:center!important}
+ .ln .h6-feat p,.ln .h6-bt p{text-wrap:balance;margin-inline:auto!important}
+ .ln .h6-num,.ln .h6-cat{display:block;text-align:center!important}
+ .ln .h6-bt{align-items:center!important}
+ .ln .d3-who .d34-lab{justify-content:center!important}
+ .ln .d3-who .d3-sub::after{margin-inline:auto!important}
+}
+.ln .h6-feat h3,.ln .h6-bt h4{text-wrap:balance}
+/* ארבע תגיות סביב התמונה. 300 המטופלים למעלה ובזהב מלא: הדבר הראשון שרואים (לין, 15.12) */
+.ln .h6-ring .h6-chip.c1{top:13%;left:-13%;right:auto;bottom:auto}
+.ln .h6-ring .h6-chip.c4{top:-1%;right:-12%;left:auto;bottom:auto;z-index:3;background:linear-gradient(135deg,#FFE3A8,#F5C26B 55%,#DDA347);border-color:#FFE9BC;color:#121B17;font-size:18px;font-weight:800;padding:9px 18px;box-shadow:0 10px 26px rgba(0,0,0,.5),0 0 26px rgba(245,194,107,.45)}
+.ln .h6-ring .h6-chip.c4 b{color:#121B17;font-weight:900;font-size:1.25em}
+.ln .h6-ring .h6-chip.c3{bottom:26%;left:-13%;top:auto;right:auto}
+.ln .h6-ring .h6-chip.c2{bottom:14%;right:-13%;left:auto;top:auto}
+@media(max-width:900px){.ln .h6-ring .h6-chip.c4{font-size:15.5px;padding:7px 14px}}
+@media(prefers-reduced-motion:no-preference){.ln .h6-ring .h6-chip.c4{animation:lnChipB 4.9s ease-in-out -3.1s infinite}}
+
+/* --- 6. איורים מונפשים (ill.js) --- */
+.ill{width:min(330px,70%);margin:4px auto 34px}
+.ill svg{display:block;width:100%;height:auto;overflow:visible}
+.ill-lead,.ill-s4{aspect-ratio:640/430}.ill-s3{aspect-ratio:640/456}
+.ln .reg-step .ill{width:min(300px,66%);margin:6px auto 24px}
+.ln #lnLoop{margin:30px auto 48px!important;text-align:center}
+
+/* הייתי מתרסקת: המשפט תמיד נראה, רק נוחת ומרעיד */
+.ln .crash{margin-bottom:26px!important}
+.ln .crash .lnx-beat{animation:crF 3.8s infinite!important;transform-origin:50% 100%}
+@keyframes crF{0%,4%{transform:translateY(-14px) rotate(-2deg);animation-timing-function:cubic-bezier(.6,0,1,.6)}12%{transform:none;animation-timing-function:ease-out}14%{transform:scale(1.05,.86)}19%{transform:translateY(-4px)}24%,84%{transform:none;animation-timing-function:ease-in-out}100%{transform:translateY(-14px) rotate(-2deg)}}
+
+@media(prefers-reduced-motion:reduce){.ln .nag p,.ln .crash .lnx-beat,.ln .ulx path,.ln .sh i{animation:none!important}.ln .ulx path{stroke-dashoffset:0}}
+html.a11y-stop .ln .nag p,html.a11y-stop .ln .crash .lnx-beat,html.a11y-stop .ln .ulx path,html.a11y-stop .ln .sh i{animation:none!important}
+html.a11y-stop .ln .ulx path{stroke-dashoffset:0}html.a11y-stop 
+
+/* תיקונים אחרי צילום */
+.ln section .hk,.ln section .hk span,.ln section p.v{text-wrap:balance!important}
+.ln .nb{white-space:nowrap}
+.ln .m2-imag{width:max-content!important;max-width:100%!important;padding-inline:20px!important}.ln .m2-imag p{white-space:nowrap}
+.ln .h6-thinks.one{margin-bottom:38px!important}
+
+/* קיר ההודעות מהקליניקה */
+#clinic-wall .cw-intro{font-size:var(--t-v)!important;line-height:1.72!important;text-wrap:balance!important;max-width:600px!important}
+.cwm{position:relative;display:block;border-radius:12px;overflow:hidden}
+.cwm i{position:absolute;display:block;height:3px;margin-top:3px;border-radius:3px;background:var(--g);transform:scaleX(0);transform-origin:100% 50%}
+.cwm.on i{animation:mxMark 6.4s cubic-bezier(.65,0,.35,1) calc(.35s + var(--hd,0s)*1.6) infinite both}
+@media(prefers-reduced-motion:reduce){.cwm i{animation:none!important;transform:none}}
+html.a11y-stop .cwm i{animation:none!important;transform:none}
+
+/* בועות מדומיינות: ממורכזות, בלי שורה ריקה של וי */
+.ln .m2-mid .m2-b p{text-align:center!important}
+.ln .m2-mid .m2-tk{display:none!important}
+.ln .m2-mid .m2-b{padding-block:14px!important}
+/* שורות של משפט גדול */
+.ln .lnx-beat{display:block;text-wrap:balance}
+#clinic-wall .cw-intro .sg+.sg{margin-top:12px}
+/* הנקודה ליד הספירה: זהב גם בהבהוב */
+@keyframes mxPing{0%{box-shadow:0 0 0 0 rgba(245,194,107,.65)}80%,100%{box-shadow:0 0 0 8px rgba(245,194,107,0)}}
+@media(prefers-reduced-motion:no-preference){.ln .h6-cd-dot{animation:mxPing 1.4s ease-out infinite!important}}
+/* אזורים נמסים זה לתוך זה, בלי פס */
+.ln #h6Who,.ln .h6-after,.ln .fin,.ln #lnCourse,.ln .m12-end,.ln #clinic-wall{box-shadow:inset 0 130px 90px -60px #121B17!important}
+.ln #lnStory{background:linear-gradient(#121C18,rgba(18,28,24,0)) 0 0/100% 260px no-repeat!important}
+@media(max-width:900px){.ln .h6-hero .h6-g{padding-bottom:64px!important}}
+
+/* מסך צר: התגיות לא על הפנים */
+@media(max-width:350px){.ln .h6-ring .h6-chip.c1{top:20%;left:-16%}.ln .h6-ring .h6-chip.c4{top:-5%;right:-9%}.ln .h6-ring .h6-chip.c3{bottom:26%}.ln .h6-ring .h6-chip.c2{bottom:8%;right:-9%}
+.ln .amt{font-size:min(19vw,64px)!important}.ln .reg-proof figcaption{font-size:14px!important}}
+/* פתיחה במחשב: קו ימין אחד */
+@media(min-width:901px){.ln .h6-hero .h6-sub,.ln .h6-hero .m12-relief{margin-inline:0!important}}
+/* כפתורים ושאלות: בלי מילה בודדת בשורה */
+.ln a.btn>span:first-child,.ln #h6Faq summary,.ln #h6Faq summary *{text-wrap:balance}
+@media(max-width:430px){.ln #lnPrice a.btn{font-size:17px!important;padding-inline:14px!important;gap:8px!important}}
+@media(max-width:350px){html .ln #lnPrice .price .amt.amt{font-size:62px!important}html .ln #lnPrice a.btn.btn{font-size:15.5px!important}html .ln #lnPrice a.btn.btn>i{width:36px!important;height:36px!important;flex:0 0 36px!important}}
+
+/* --- 7. פירוק גושי טקסט בטכניקות של הדף החי --- */
+.ln .lt{max-width:430px;margin:26px auto 40px;text-align:center}
+.ln .lt p{margin:0 0 16px!important;font-size:calc(var(--t-v) + 3px);font-weight:700;line-height:1.45;color:#fff;text-wrap:balance;transition:opacity .55s ease,color .55s ease}
+.ln .lt.js p{opacity:.26}.ln .lt.js p.in{opacity:1}.ln .lt.js p.now{color:var(--g)}
+.ln .rl{position:relative;max-width:360px;margin:6px auto 40px;padding:6px 34px 6px 0;text-align:right}
+.ln .rl p{position:relative;margin:0 0 22px!important;font-size:var(--t-v);line-height:1.6;color:#F3E9DF;text-wrap:balance;transition:opacity .55s ease}
+.ln .rl p:last-child{margin-bottom:0!important}
+.ln .rl-r{position:absolute;top:18px;bottom:40px;right:6px;width:1px;background:rgba(245,194,107,.22)}
+.ln .rl-r b{position:absolute;top:0;right:0;width:1px;height:calc(var(--p,1)*100%);background:var(--g);box-shadow:0 0 12px rgba(245,194,107,.8)}
+.ln .rl p::before{content:"";position:absolute;top:.55em;right:-33px;width:11px;height:11px;border-radius:50%;background:var(--g);box-shadow:0 0 0 5px rgba(245,194,107,.14),0 0 18px rgba(245,194,107,.55);transition:opacity .4s}
+.ln .rl.js p{opacity:.35}.ln .rl.js p.in{opacity:1}
+/* הפייסבוק: תמונה אחת שחוזרת אחורה בשנים */
+.yrs{position:relative;width:min(290px,74%);margin:10px auto 44px}
+.yrs-f{position:relative;aspect-ratio:3/2;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(245,194,107,.4),0 30px 60px -26px rgba(0,0,0,.9)}
+.yrs-f i{position:absolute;inset:0;background:center/cover;opacity:0;animation:yrI 9s infinite}
+.yrs-f::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(18,27,23,.82))}
+.yrs-n{position:absolute;bottom:22px;right:20px;height:44px;width:120px;direction:ltr}
+.yrs-n b{position:absolute;right:0;bottom:0;font:800 40px/1 Heebo,sans-serif;color:var(--g);letter-spacing:-1px;opacity:0;animation:yrN 9s infinite}
+.yrs :nth-child(2){animation-delay:3s}.yrs :nth-child(3){animation-delay:6s}
+.yrs-n,.yrs-r{animation:none}
+.yrs-r{position:absolute;bottom:12px;left:20px;right:20px;height:1px;background:rgba(245,194,107,.25)}
+.yrs-r i{position:absolute;inset:0;background:var(--g);transform-origin:100% 50%;animation:yrR 9s linear infinite}
+@keyframes yrI{0%{opacity:0;transform:scale(1.07)}7%,33%{opacity:1}41%{opacity:0;transform:scale(1)}100%{opacity:0}}
+@keyframes yrN{0%{opacity:0;translate:0 10px}6%,31%{opacity:1;translate:0 0}36%,100%{opacity:0;translate:0 -8px}}
+@keyframes yrR{0%{transform:scaleX(0)}94%,100%{transform:scaleX(1)}}
+.yrs:not(.on) *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.yrs *{animation:none!important}.yrs-f i:last-child,.yrs-n b:last-child{opacity:1}}
+html.a11y-stop .yrs *{animation:none!important}html.a11y-stop .yrs-f i:last-child,html.a11y-stop .yrs-n b:last-child{opacity:1}
+/* ההקלדה לעידו: רק שדה הקלדה, כמו בדף החי, בלי טלפון ובלי מקלדת */
+.ln .KIN-draft{background:none!important;border:0!important;box-shadow:none!important;min-height:0!important;height:auto!important;overflow:visible!important;max-width:380px!important;margin:6px auto 74px!important;padding:0!important}
+.ln .KIN-draft .kin12-bar,.ln .KIN-draft .kin12-chat,.ln .KIN-draft .kin12-kb{display:none!important}
+.ln .KIN-draft .kin12-row{display:flex;align-items:center;gap:10px;background:none!important;padding:0!important;margin:0!important;border:0!important}
+.ln .KIN-draft .kin12-field{flex:1;min-height:78px;display:flex;align-items:center;padding:12px 22px!important;border-radius:28px!important;background:#121B17!important;border:1.5px solid rgba(245,194,107,.4)!important;color:#F3E9DF!important;font-size:18px!important;font-weight:600;line-height:1.4!important}
+.ln .KIN-draft .kin12-send{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%!important;background:rgba(245,194,107,.1)!important;border:1.5px solid #F5C26B!important;color:#F5C26B!important}
+/* השעונים קטנים ושקטים יותר */
+.ln .KIN-watch .kin12-dial,.ln .KIN-watch .kin12-dig{zoom:.74}
+.ln .t13-solo .t13-dial{zoom:.66}
+/* הטלפון היחיד באזור הזה: נמוך וצר יותר */
+.ln .KIN-friend{min-height:0!important;height:470px!important;max-width:330px!important;margin-inline:auto!important}
+.ln .KIN-advice{max-width:330px!important;margin-inline:auto!important}
+.ln .KIN-draft .kin12-ns{position:absolute!important;inset:auto 0 auto 0!important;top:calc(100% + 16px)!important;height:auto!important;margin:0!important;padding:0!important;background:none!important;text-align:center;font-size:19px!important;line-height:1.3!important}
+/* קיר ההודעות: פתיחה הדרגתית */
+.cw-wall.cut{max-height:1080px;overflow:hidden;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}
+@media(min-width:768px){.cw-wall.cut{max-height:820px}}
+.cw-more{display:none;place-items:center;width:56px;height:56px;margin:6px auto 26px;padding:0;border-radius:50%;border:1px solid rgba(245,194,107,.65);background:rgba(245,194,107,.08);box-shadow:0 0 0 6px rgba(245,194,107,.05),0 0 30px rgba(245,194,107,.16);cursor:pointer}
+.cw-wall.cut+.cw-more{display:grid}
+.cw-more svg{width:22px;height:22px;fill:none;stroke:#F5C26B;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cw-more:focus-visible{outline:2px solid #FFE9BC;outline-offset:4px}
+/* ===== שכבת התנועה (טיוטה 19). לין, 15.12: "אני רוצה שיהיה הרבה יותר אנימציות בתוך הדף". בלי דמויות, בלי טלפונים ובלי אייקונים: המילים, האור והגלילה זזים ===== */
+/* א. השורות של הסיפור עולות מילה אחרי מילה, מהר */
+.ln p.v.mo[data-r]{opacity:1!important;transform:none!important;transition:none!important}
+.mo .mw{display:inline-block;opacity:.1;transform:translateY(.75em) scale(.94)}
+.mo.mo-in .mw{animation:moW .48s cubic-bezier(.2,.95,.25,1) calc(var(--i)*var(--st,24ms)) both}
+.mo.mo-done .mw{opacity:1;transform:none;animation:none}
+@keyframes moW{0%{opacity:.1;transform:translateY(.75em) scale(.94)}60%{opacity:1}100%{opacity:1;transform:none}}
+/* משפט מודגש: גל זהב שעובר בו שוב ושוב */
+.ln .mo.mo-done.mo-on strong .mw{animation:moGold 4.6s ease-in-out calc(var(--wi)*90ms) infinite}
+@keyframes moGold{0%,26%,100%{color:#fff;text-shadow:none}11%{color:#FFD07A;text-shadow:0 0 20px rgba(245,194,107,.75)}}
+
+/* ב. מילים שעושות את מה שהן אומרות */
+.kw{display:inline-block;white-space:nowrap;transform-origin:50% 55%;color:var(--g);font-weight:800}
+.lnx-beat .kw,.lt .kw{font-weight:inherit}
+.kw.mo-on{animation:var(--kw) var(--kd,3.2s) infinite both}
+.kw-flip{--kw:kwFlip;--kd:3.4s}
+@keyframes kwFlip{0%,16%{transform:rotate(0)}34%,50%{transform:rotate(180deg)}68%{transform:rotate(368deg)}74%,100%{transform:rotate(360deg)}}
+.kw-choke{--kw:kwChoke;--kd:2.6s}
+@keyframes kwChoke{0%,100%{transform:scale(1)}30%{transform:scale(.7,1.12)}36%{transform:scale(.74,1.1)}42%{transform:scale(.68,1.14)}48%{transform:scale(.73,1.1)}66%{transform:scale(1.05,.98)}}
+.kw-heart{--kw:kwHeart;--kd:1.15s}
+@keyframes kwHeart{0%,52%,100%{transform:scale(1);text-shadow:0 0 0 rgba(245,194,107,0)}14%{transform:scale(1.2);text-shadow:0 0 26px rgba(245,194,107,.9)}26%{transform:scale(1.02)}38%{transform:scale(1.13);text-shadow:0 0 18px rgba(245,194,107,.6)}}
+.kw-shake{--kw:kwShake;--kd:2.2s}
+@keyframes kwShake{0%,48%,100%{transform:none}4%,12%,20%,28%,36%{transform:translateX(-2.5px) rotate(-1.6deg)}8%,16%,24%,32%,40%{transform:translateX(2.5px) rotate(1.6deg)}}
+.kw-heavy{--kw:kwHeavy;--kd:3.6s;transform-origin:50% 100%}
+@keyframes kwHeavy{0%,12%{transform:none}34%{transform:translateY(.3em) scale(1,.72)}72%{transform:translateY(.3em) scale(1,.74)}88%,100%{transform:none}}
+.kw-gone{--kw:kwGone;--kd:3.8s}
+@keyframes kwGone{0%,22%{opacity:1;filter:blur(0);transform:none}50%,70%{opacity:0;filter:blur(9px);transform:translateX(-22px) scale(1.08)}90%,100%{opacity:1;filter:blur(0);transform:none}}
+.kw-up{--kw:kwUp;--kd:2.8s}
+@keyframes kwUp{0%,100%{transform:translateY(0)}45%{transform:translateY(-.5em);text-shadow:0 14px 18px rgba(245,194,107,.45)}}
+.kw-stuck{--kw:kwStuck;--kd:2.7s}
+@keyframes kwStuck{0%,10%{transform:none}24%{transform:translateX(-16px) skewX(9deg)}30%{transform:translateX(4px) skewX(-4deg)}35%{transform:none}52%{transform:translateX(-16px) skewX(9deg)}58%{transform:translateX(4px) skewX(-4deg)}63%,100%{transform:none}}
+.kw-stamp{--kw:kwStamp;--kd:3.4s}
+@keyframes kwStamp{0%{transform:scale(2.3) rotate(-9deg);opacity:0}11%{transform:scale(.9);opacity:1}16%{transform:scale(1.06)}20%,86%{transform:none;opacity:1;text-shadow:0 0 20px rgba(245,194,107,.55)}96%,100%{transform:scale(1.2);opacity:0}}
+.kw-burst{--kw:kwBurst;--kd:2.8s}
+@keyframes kwBurst{0%,8%{transform:scale(1)}34%{transform:scale(.84)}42%{transform:scale(1.15) rotate(-3deg);text-shadow:0 0 34px rgba(255,208,122,1)}50%{transform:scale(1.07) rotate(2deg)}60%,100%{transform:scale(1)}}
+.kw-sleep{--kw:kwSleep;--kd:3.8s;transform-origin:0 100%}
+@keyframes kwSleep{0%,12%{transform:none;opacity:1}46%,72%{transform:rotate(-13deg) translateY(5px);opacity:.4}92%,100%{transform:none;opacity:1}}
+.kw-nod{--kw:kwNod;--kd:1.9s}
+@keyframes kwNod{0%,50%,100%{transform:none}10%{transform:translateY(.16em) rotateX(38deg)}20%{transform:none}30%{transform:translateY(.16em) rotateX(38deg)}40%{transform:none}}
+.kw-no{--kw:kwNo;--kd:2.1s}
+@keyframes kwNo{0%,56%,100%{transform:none}10%{transform:translateX(-13px) rotate(-2deg)}22%{transform:translateX(13px) rotate(2deg)}34%{transform:translateX(-9px)}45%{transform:translateX(6px)}}
+.kw-calm{--kw:kwCalm;--kd:3s}
+@keyframes kwCalm{0%,100%{transform:scale(1);letter-spacing:0;text-shadow:0 0 12px rgba(245,194,107,.25)}50%{transform:scale(1.13);letter-spacing:.05em;text-shadow:0 0 44px rgba(245,194,107,.85)}}
+.kw-dim{--kw:kwDim;--kd:3.4s}
+@keyframes kwDim{0%,34%{opacity:1}37%{opacity:.25}40%{opacity:.9}44%,74%{opacity:.16}78%{opacity:.8}81%{opacity:.35}85%,100%{opacity:1}}
+.kw-fog{--kw:kwFog;--kd:3.4s}
+@keyframes kwFog{0%,24%,82%,100%{filter:blur(0);opacity:1}46%,60%{filter:blur(8px);opacity:.5}}
+/* נאום במקלחת: כל מילה צוברת ווליום */
+.kw-loud{white-space:normal;--kw:none}.kw-loud .kl{display:inline-block}
+.kw-loud.mo-on .kl{animation:kwLoud 2.6s ease-out calc(var(--i)*.17s) infinite}
+@keyframes kwLoud{0%,34%,100%{transform:none}13%{transform:scale(1.07) translateY(-.26em);color:#FFF1CC;text-shadow:0 0 30px rgba(255,208,122,1)}}
+/* מילה שנמחקת ונכתבת מחדש */
+.kw-del .kl{display:inline-block}
+.kw-del{--kw:none;position:relative}
+.kw-del::after{content:'';position:absolute;left:-3px;top:.12em;bottom:.12em;width:2px;background:var(--g);opacity:0}
+.kw-del.mo-on::after{animation:kwCaret 1s steps(1) infinite}
+.kw-del.mo-on .kl{animation:kwDel 4.2s linear calc(var(--r)*-.09s) infinite}
+@keyframes kwDel{0%,40%{opacity:1}42%,72%{opacity:0}74%,100%{opacity:1}}
+@keyframes kwCaret{0%,100%{opacity:1}50%{opacity:0}}
+/* הבזק אור מאחורי משפט גדול */
+.ln .lnx-b2{position:relative}
+.ln .lnx-b2::before{content:"";position:absolute;left:50%;top:50%;width:min(420px,110%);height:230px;margin:-115px 0 0 max(-210px,-55%);background:radial-gradient(closest-side,rgba(245,194,107,.24),rgba(245,194,107,0));opacity:0;pointer-events:none}
+.ln .lnx-b2.mo-on::before{animation:moAura 3.2s ease-in-out infinite}
+@keyframes moAura{0%,100%{opacity:.25;transform:scale(.72)}50%{opacity:1;transform:scale(1.15)}}
+
+/* אור חם אחד שנע לאט על כל הדף */
+.mo-amb{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden;opacity:0;transition:opacity .8s}
+.mo-amb.mo-on{opacity:1}
+.mo-amb i{position:absolute;width:150vmax;height:90vmax;left:50%;top:50%;margin:-45vmax 0 0 -75vmax;background:radial-gradient(closest-side,rgba(245,194,107,.12),rgba(221,163,71,.04) 55%,transparent)}
+.mo-amb i+i{background:radial-gradient(closest-side,rgba(255,170,90,.085),transparent 80%)}
+.mo-amb.mo-on i{animation:amA 11s ease-in-out infinite alternate}
+.mo-amb.mo-on i+i{animation:amB 8s ease-in-out infinite alternate}
+@keyframes amA{0%{transform:translate(34vw,-38vh) scale(.7)}100%{transform:translate(-34vw,34vh) scale(1)}}
+@keyframes amB{0%{transform:translate(-40vw,30vh) scale(.6)}100%{transform:translate(36vw,-26vh) scale(.95)}}
+
+/* ג. חמשת הצעדים: אור שיורד מצעד לצעד, וטבעת שנפתחת כשהוא מגיע */
+.ln .reg-step .stn{position:relative}
+.ln .reg-step.mo-on .stn{animation:stPop 3.4s cubic-bezier(.3,1.4,.4,1) infinite}
+@keyframes stPop{0%,100%{box-shadow:0 0 0 6px rgba(245,194,107,.05),0 0 34px rgba(245,194,107,.14);transform:scale(1)}7%{box-shadow:0 0 0 10px rgba(245,194,107,.2),0 0 70px rgba(245,194,107,.85);transform:scale(1.2)}26%{transform:scale(1);box-shadow:0 0 0 6px rgba(245,194,107,.08),0 0 40px rgba(245,194,107,.3)}}
+.ln .stn::before,.ln .stn::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1.5px solid var(--g);opacity:0}
+.ln .reg-step.mo-on .stn::before{animation:stRing 3.4s ease-out infinite}
+.ln .reg-step.mo-on .stn::after{animation:stRing 3.4s ease-out .22s infinite}
+@keyframes stRing{0%,4%{opacity:0;transform:scale(1)}8%{opacity:.9}40%,100%{opacity:0;transform:scale(2.7)}}
+.mo-bead{position:absolute;left:50%;bottom:60px;width:9px;height:9px;margin-left:-4px;border-radius:50%;background:#FFE3A3;box-shadow:0 0 16px 5px rgba(245,194,107,.75);opacity:0;z-index:1}
+.mo-on>.mo-bead{animation:stBead 3.4s cubic-bezier(.5,0,.7,1) infinite}
+@keyframes stBead{0%,62%{opacity:0;transform:translateY(0)}68%{opacity:1}96%{opacity:1;transform:translateY(46px)}100%{opacity:0;transform:translateY(50px)}}
+
+/* ד. הפרקים: התמונה מתרוממת אל הקורא עם הגלילה, והמספר מתמלא בזהב */
+.mo-tilt{transform:perspective(900px) rotateX(calc((1 - var(--s,1))*38deg)) translateY(calc((1 - var(--s,1))*40px)) scale(calc(.8 + .2*var(--s,1)));transform-origin:50% 100%}
+.ln .h6-feat .h6-num{position:relative}
+.ln .h6-feat .h6-num[data-n]::after{content:attr(data-n);position:absolute;inset:0;-webkit-text-stroke:0;-webkit-text-fill-color:#F5C26B;clip-path:inset(calc((1 - var(--s,1))*100%) -20% 0 -20%)}
+.ln .h6-feat[data-r]{transition-duration:.45s}
+
+/* ה. מעבר בין אזורים: קו זהב שנפתח מהאמצע וניצוץ שרץ עליו */
+.mo-sep{position:relative;display:block;width:min(340px,72%);height:1px;margin:6px auto 40px}
+.mo-sep::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--g) 30%,var(--g) 70%,transparent);transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.9,.2,1)}
+.mo-sep.mo-on::before{transform:scaleX(1)}
+.mo-sep i{position:absolute;top:-1.5px;left:0;right:0;height:4px;opacity:0}
+.mo-sep i::after{content:"";position:absolute;right:0;top:0;width:54px;height:4px;border-radius:4px;background:linear-gradient(90deg,#FFF4DA,rgba(245,194,107,0));box-shadow:0 0 18px rgba(255,227,163,.8)}
+.mo-sep.mo-on i{animation:moRun 2.6s cubic-bezier(.45,0,.55,1) .4s infinite}
+@keyframes moRun{0%{opacity:0;transform:translateX(0)}12%{opacity:1}82%{opacity:1}100%{opacity:0;transform:translateX(-84%)}}
+
+/* ו. אור שמסתובב על המסגרת של המחיר, ועובר על השאלות */
+.mo-ring{position:absolute;inset:-1px;border-radius:inherit;padding:2px;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.mo-ring::before{content:"";position:absolute;left:50%;top:50%;width:1800px;height:1800px;margin:-900px 0 0 -900px;background:conic-gradient(transparent 0 74%,rgba(245,194,107,.55) 88%,#FFF4DA 96%,transparent 100%)}
+.mo-ring.mo-on::before{animation:moTurn 5.5s linear infinite}
+@keyframes moTurn{to{transform:rotate(360deg)}}
+.ln #h6Faq details.mo-c{position:relative;overflow:hidden}
+.ln #h6Faq details.mo-c::before{content:"";position:absolute;top:0;bottom:0;right:-40%;width:36%;background:linear-gradient(90deg,transparent,rgba(255,227,163,.17),transparent);pointer-events:none;opacity:0}
+.ln #h6Faq .mo-on details.mo-c::before{opacity:1;animation:moFaq 5s ease-in-out calc(var(--i)*.28s) infinite}
+@keyframes moFaq{0%{transform:translateX(0)}34%,100%{transform:translateX(-420%)}}
+
+/* ז. הודעות המטופלים נכנסות לסירוגין משני הצדדים */
+#clinic-wall .cw-wall{overflow-x:clip}
+#clinic-wall .cw-item.mo-c[data-r]:not(.in){transform:translateX(var(--fx)) rotate(var(--fr))!important}
+#clinic-wall .cw-item.mo-c[data-r]{transition:opacity .4s ease-out,transform .6s cubic-bezier(.2,1.2,.35,1)}
+
+@media(prefers-reduced-motion:reduce){.kw,.kl,.mw,.mo-amb i,.mo-sep i,.mo-bead,.mo-ring::before,.stn,.stn::before,.stn::after,.lnx-b2::before,.mo-c::before{animation:none!important}.mo .mw{opacity:1;transform:none}.mo-tilt{transform:none}}
+html.a11y-stop .ln :is(.kw,.kl,.mw,.mo-amb i,.mo-sep i,.mo-bead,.stn){animation:none!important}
+html.a11y-stop .ln :is(.mo-ring,.stn,.lnx-b2,.mo-c)::before,html.a11y-stop .ln .stn::after{animation:none!important}
+html.a11y-stop .mo .mw{opacity:1;transform:none}html.a11y-stop .mo-tilt{transform:none}
